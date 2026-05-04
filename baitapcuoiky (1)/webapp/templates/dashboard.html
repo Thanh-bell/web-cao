@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+{% block content %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+<h1>Analytics Dashboard</h1>
+<div class="row">
+  <div class="col-md-6">
+    <canvas id="top10Chart"></canvas>
+  </div>
+  <div class="col-md-6">
+    <canvas id="ratingChart"></canvas>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js/dist/chart.umd.js"></script>
+<script src="/static/js/charts.js"></script>
+{% endblock %}

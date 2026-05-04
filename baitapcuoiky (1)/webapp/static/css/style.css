@@ -1,0 +1,196 @@
+/* Màu nền cho toàn trang */
+body {
+    background-color: #f7f9fc;
+    color: #222;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* 🔵 Thanh tiêu đề trên cùng */
+.top-header {
+    width: 100%;
+    background-color: #1c6dd0;
+    color: white;
+    padding: 15px 25px;
+    font-size: 22px;
+    font-weight: bold;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Màu header chữ */
+h1, h2, h3 {
+    color: #1c4e80;
+}
+
+/* ====================== */
+/* ⭐ FORM FILTER */
+/* ====================== */
+
+.filter-box {
+    background: white;
+    padding: 18px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    margin-bottom: 20px;
+}
+
+.form-control,
+.form-select {
+    border-radius: 8px !important;
+    border: 1px solid #c5d3e5;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #1c6dd0;
+    box-shadow: 0 0 0 3px rgba(28, 109, 208, 0.25);
+}
+
+/* Nút Filter */
+.btn-primary {
+    background-color: #1c6dd0;
+    border-color: #1c6dd0;
+    border-radius: 8px;
+}
+
+.btn-primary:hover {
+    background-color: #155bb5;
+}
+
+/* Nút Details */
+.btn-secondary {
+    background-color: #596e79;
+    border-color: #596e79;
+    border-radius: 6px;
+}
+
+.btn-secondary:hover {
+    background-color: #46575f;
+}
+
+/* Outline button (vd: Dashboard) */
+.btn-outline-primary {
+    border-radius: 8px;
+    border-width: 2px;
+    color: #1c6dd0;
+    border-color: #1c6dd0;
+}
+
+.btn-outline-primary:hover {
+    background: #1c6dd0;
+    color: white;
+}
+
+/* ====================== */
+/* ⭐ TABLE STYLE */
+/* ====================== */
+
+.table-wrapper {
+    background: white;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.table {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.table thead {
+    background-color: #1c6dd0;
+    color: white;
+}
+
+.table thead th {
+    padding: 12px;
+    font-size: 15px;
+}
+
+/* Màu cho các dòng của bảng */
+.table tbody tr:nth-child(odd) {
+    background-color: #eef3fa;
+}
+
+.table tbody tr:nth-child(even) {
+    background-color: #d9e4f2;
+}
+
+/* Hover khi rê chuột */
+.table tbody tr:hover {
+    background-color: #bcd4f4;
+    transition: 0.2s;
+}
+
+/* Giúp text căn giữa chính đẹp */
+.table td, .table th {
+    vertical-align: middle;
+    padding: 10px 12px;
+}
+
+/* ====================== */
+/* ⭐ HEADER TRANG */
+/* ====================== */
+
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 18px;
+}
+
+.page-title {
+    margin: 0;
+    font-size: 70px;
+    font-weight: 800;
+    color: #1c4e80;
+}
+
+/* ====================== */
+/* ⭐ Responsive */
+/* ====================== */
+
+@media (max-width: 576px) {
+    .page-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .filter-box form {
+        flex-direction: column;
+    }
+}
+
+.hero-header {
+    background: url("/static/img/banner.jpg") center/cover no-repeat;
+    height: 220px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    padding-left: 30px;
+    color: white;
+    font-weight: 700;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+}
+
+.hero-title {
+    font-size: 42px;
+    text-shadow: 0 2px 6px rgba(0,0,0,0.5);
+    font-family: "Poppins", sans-serif;
+}
+.book-thumb {
+    height: 70px;
+    width: 50px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+.star {
+    font-size: 18px;
+    color: #ccc;            /* màu sao chưa được đánh */
+    margin-right: 2px;
+}
+
+.star.filled {
+    color: #f5c518;         /* màu vàng sao đã đánh */
+}

@@ -1,0 +1,31 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>{{ book.title }}</h2>
+<div class="row">
+  <div class="col-md-3">
+    <img src="{{ book.image_url }}" alt="cover" class="img-fluid">
+  </div>
+  <div class="col-md-9">
+    <p><strong>Price:</strong> £{{ '%.2f'|format(book.price) }}</p>
+    <p><strong>Rating:</strong> {{ book.rating }}</p>
+    <p><strong>Availability:</strong> {{ book.availability }}</p>
+    <p><a href="{{ book.link }}" target="_blank">Original page</a></p>
+  </div>
+</div>
+
+<h4 class="mt-4">You may also like</h4>
+<div class="row">
+  {% for r in recs %}
+  <div class="col-md-4">
+    <div class="card mb-3">
+      <img src="{{ r.image_url }}" class="card-img-top" alt="cover">
+      <div class="card-body">
+        <h6 class="card-title">{{ r.title }}</h6>
+        <p class="card-text">£{{ '%.2f'|format(r.price) }}</p>
+        <a href="/book/{{ r.id }}" class="btn btn-sm btn-primary">View</a>
+      </div>
+    </div>
+  </div>
+  {% endfor %}
+</div>
+{% endblock %}
